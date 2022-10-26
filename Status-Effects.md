@@ -51,6 +51,11 @@ Like fire resistance protects against fire and lava, freezing resistance protect
 **Ingredient:** Sweet Berries<br>
 **Modifiers:** Redstone, Glowstone
 
+## Ferocity Effect
+The ferocity effect adds 10 Ferocity per level. Ferocity potions are at the moment only available in the creative inventory.
+
+**Brewable:** No
+
 ## Dodging
 Dodging causes mob attacks to have a chance of `10 * level`% to miss, negating any damage completely. Due to balancing it doesn't activate if the attacker is an player, meaning it is useless in pvp.
 
@@ -65,5 +70,6 @@ Lightning is an instant effect that strikes a lightning onto the target. If the 
 **Modifiers:** None
 
 ## Splittering Arrows [UPCOMING]
-Splittering Arrows causes arrows to splitter on impact, causing them to deal `4 * level` HP splash damage around the main target. If the arrow was a spectral arrow, targets that are hit by the splitters get also glowing for 5 seconds. Splitters can be blocked with shields **Note:** It only supports vanilla shields/arrows!<br>
+Splittering Arrows causes arrows to splitter on impact, causing them to deal `4 * level` HP splash damage around the main target. If the arrow was a spectral arrow, targets that are hit by the splitters get also glowing for 5 seconds. Splitters can be blocked with shields **Note:** It only supports vanilla shields/arrows!
+
 **This isn't released yet!**
