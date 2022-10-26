@@ -28,3 +28,42 @@ Archery works like a strength potion for ranged attacks, adding 3 extra damage p
 **Brewable:** Yes<br>
 **Ingredient:** Spectral Arrow<br>
 **Modifiers:** Redstone, Glowstone
+
+## Knockback
+Knockback amplifies the knockback of melee attacks greatly. It does stack with the knockback enchantment, with the enchantment being applied first, causing mobs to fly really far away if no blocks are in the way
+
+**Brewable:** Yes<br>
+**Ingredient:** Slimeball<br>
+**Modifiers:** Glowstone (can be applied twice)
+
+## Magnetic
+The magnetic effect increases the item pickup radius to `5 + 1 per extra level` blocks. It exists only as a drinkable potion called *Molten Iron Bottle*, however, there are no splash potions or lingering potions or tipped arrows.
+
+**Brewable:** Yes<br>
+**Ingredient:** Iron Ingot<br>
+**Modifiers:** None<br>
+**Special Information:** Requires an empty glass bottle as "base potion".
+
+## Freezing Resistance
+Like fire resistance protects against fire and lava, freezing resistance protects against the vanilla freezing effect.
+
+**Brewable:** Yes<br>
+**Ingredient:** Sweet Berries<br>
+**Modifiers:** Redstone, Glowstone
+
+## Dodging
+Dodging causes mob attacks to have a chance of `10 * level`% to miss, negating any damage completely. Due to balancing it doesn't activate if the attacker is an player, meaning it is useless in pvp.
+
+**Brewing:**
+Dodge Potions can be brewed by adding sugar to a jump boost potion **or** by adding a rabbit foot to a speed potion. It can be modified with Redstone and Glowstone
+
+## Lightning
+Lightning is an instant effect that strikes a lightning onto the target. If the difficulty is peaceful or if the target is a player in creative mode, the lightning is only a visual effect, similar to these that appear when activating a skeleton horse trap.
+
+**Brewable:** Yes<br>
+**Ingredient:** Copper Ingot<br>
+**Modifiers:** None
+
+## Splittering Arrows [UPCOMING]
+Splittering Arrows causes arrows to splitter on impact, causing them to deal `4 * level` HP splash damage around the main target. If the arrow was a spectral arrow, targets that are hit by the splitters get also glowing for 5 seconds. Splitters can be blocked with shields **Note:** It only supports vanilla shields/arrows!<br>
+**This isn't released yet!**
