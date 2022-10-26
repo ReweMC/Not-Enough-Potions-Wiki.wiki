@@ -14,3 +14,17 @@ Stunning freezes mobs completly for the duration of the effect, but it has absol
 **Ingredient:** Obsidian<br>
 **Modifiers:** None<br>
 **Special Information:** Requires a Nether distillate as base potion.
+
+## Fire Circle
+Fire Circle causes melee attacks to set the target on fire for `3 + 2 for every extra level` seconds, kinda like the fire aspect enchantment.
+
+**Brewable:** Yes<br>
+**Ingredient:** Sulphur<br>
+**Modifiers:** None
+
+## Archery
+Archery works like a strength potion for ranged attacks, adding 3 extra damage per level. **Note:** The effect works only on arrows (As long as they are in the `#minecraft:arrows` tag, it doesn't support modded guns or other ranged items like snowballs.
+
+**Brewable:** Yes<br>
+**Ingredient:** Spectral Arrow<br>
+**Modifiers:** Redstone, Glowstone
