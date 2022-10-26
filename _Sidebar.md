@@ -1,5 +1,9 @@
 **[Home](https://github.com/ReweMC/Not-Enough-Potions-Wiki/wiki)**
 
+**Game Meachanics**
+
+![Fletching Table](https://github.com/ReweMC/Not-Enough-Potions-Wiki/blob/master/assets/sprites/fletching_table_side.png?raw=true) [Fletching Table GUI]()<br>
+
 **Potions**
 
 ![Blue Potion Sprite](https://github.com/ReweMC/Not-Enough-Potions-Wiki/blob/master/assets/sprites/sprite_vanilla_potion.png?raw=true) [Additional Vanilla Potions]()<br>
