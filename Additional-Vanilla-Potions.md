@@ -1,0 +1,28 @@
+The mod adds some new potions for vanilla effects that have no potion by default. Here are all recipes for these potions listed.
+
+## Haste
+**Ingredient:** Coal (Only normal coal, not charcoal!)<br>
+**Base Potion:** Awkward Potion<br>
+**Redstione:** Yes<br>
+**Glowstone:** Yes
+
+## Absorption
+**Ingredient:** Golden Apple<br>
+**Base Potion:** Awkward Potion<br>
+**Redstione:** Yes<br>
+**Glowstone:** Yes
+
+## Nausea
+**Ingredient:** Sulphur<br>
+**Base Potion:** Water Bottle<br>
+**Redstione:** No<br>
+**Glowstone:** No
+
+## Blindness
+**Ingredient:** Spider Eye<br>
+**Base Potion:** Night Vision Potion<br>
+**Redstione:** No<br>
+**Glowstone:** No
+
+## Hunger
+See 
