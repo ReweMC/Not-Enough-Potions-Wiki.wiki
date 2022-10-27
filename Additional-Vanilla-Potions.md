@@ -25,4 +25,4 @@ The mod adds some new potions for vanilla effects that have no potion by default
 **Glowstone:** No
 
 ## Hunger
-See 
+See [Swamp Water Bottle](https://github.com/ReweMC/Not-Enough-Potions-Wiki/wiki/Swamp-Water-Bottle) for more info
