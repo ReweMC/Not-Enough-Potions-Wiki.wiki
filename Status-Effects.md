@@ -73,3 +73,11 @@ Lightning is an instant effect that strikes a lightning onto the target. If the 
 Splittering Arrows causes arrows to splitter on impact, causing them to deal `4 * level` HP splash damage around the main target. If the arrow was a spectral arrow, targets that are hit by the splitters get also glowing for 5 seconds. Splitters can be blocked with shields **Note:** It only supports vanilla shields/arrows!
 
 **This isn't released yet!**
+
+## Rickroll Effect [UPCOMING]
+The Rickroll effect is a joke/easteregg instant effect that plays [Never gonna give you up](https://www.youtube.com/watch?v=dQw4w9WgXcQ) if applied to a player.
+
+**Brewing:**
+Rickroll Potions can be brewed with a jukebox. However, there are two special things to note when brewing rickroll potions:<br>
+**1.** The potions get a random color if brewed in a brewing stand. In the creative inventory, they are colored with a skin-tone.<br>
+**2.** Ingredients (Jukebox, Gunpowder, Dragon Breath) will be **not** consumed during the brewing, making rickroll potions extremely cheap.<br>**This is not a bug!**
